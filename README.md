@@ -21,7 +21,7 @@
 
 <p align="center"
 <br> <img width="300" src='https://github.com/hiessoovig/hiessoovig/blob/main/4oKz5y8pWwVEX2O3PHpAOqVrJIP8ywRsaIg8ozOE6wLprO9yHimuFhF7pXMBXKXrM3T6OT7vidSx7Kf7UWxu0dDc.jpg?raw=true'>
-<h2 align='center'> w2i, большую часть времени offtab </h2>
+<h2 align='center'> ПОЖАЛУЙСТА w2i! я большую часть времени off tab и могу отвечать с большой задержкой, однако если вы всё ещё будете в сети когда я замечу — я обязательно напишу! </h2>
 </p>        
 
 <p align='center' 
@@ -30,7 +30,7 @@
 </p>
 
 <p 
-<br> <h2 align='center'> я очень сговорчивый и понимающий человек. если между нами возникло какое-то недопонимание - прошу всё обсуждать открыто. </h2>
+<br> <h2 align='center'> я очень сговорчивый и понимающий человек. если между нами возникло какое-то недопонимание — прошу всё обсуждать открыто! ^_^ </h2>
 </p>
 
 <p>
@@ -46,7 +46,7 @@
 </details>
 <details align='center'>
 <summary> <strong>аниме, манги, веб-комиксы, мультсериалы, сериалы </strong> </summary>
-       Homestuck, Made in Abyss, The Amazing Digital Circus, Arcane, Owari no Seraph, Neon Genesis Evangelion, Oshi no Ko, Over The Garden Wall, The Boys, Heavens Offical's Blessing, Jujutsu Kaisen, Bungou Stray Dogs, Demon Slayer: Kimetsu no Yaiba, Hazbin Hotel, Helluva Boss
+       Homestuck, Made in Abyss, Tokyo Ghoul, The Amazing Digital Circus, Arcane, Owari no Seraph, Neon Genesis Evangelion, Oshi no Ko, Over The Garden Wall, The Boys, Heavens Offical's Blessing, Jujutsu Kaisen, Bungou Stray Dogs, Demon Slayer: Kimetsu no Yaiba, Hazbin Hotel, Helluva Boss
 </details>
 
 <br> <h1 align='center'> <strong>музыка </h1> </strong> </p>
